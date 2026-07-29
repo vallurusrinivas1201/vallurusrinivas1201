@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Valluru Srinivas</h1>
-<h3 align="center">AI & ML Undergraduate at VNRVJIET | Open Source Learner| Python |Java| Web Development | CSE Diploma</h3>
+<h3 align="center">AI & ML Undergraduate at VNRVJIET | Open Source Learner| Python |Java| Web Development </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vallurusrinivas1201&label=Profile%20views&color=0e75b6&style=flat" alt="vallurusrinivas1201" /> </p>
 
