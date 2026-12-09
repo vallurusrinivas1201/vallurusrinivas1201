@@ -5,7 +5,7 @@
 ### 🚀 AI & ML Undergraduate at VNR VJIET
 ### 💻 Open Source Learner | Java | Python | Full Stack Developer
 
-<img src="https://komarev.com/ghpvc/?username=vallurusrinivas1201&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
+
 
 </div>
 
