@@ -28,7 +28,7 @@
 </a>
 
 <a href="https://www.hackerrank.com/vallurusrinivas1">
-<img src="https://skillicons.dev/icons?i=hackerrank" height="45"/>
+<img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="45" alt="HackerRank"/>
 </a>
 
 <a href="https://leetcode.com/valluru_srinivas">
@@ -46,7 +46,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,c,html,css,js,bootstrap,react,nodejs,mongodb,git,github,vscode,oracle,aws"/>
+<img src="https://skillicons.dev/icons?i=java,python,c,html,css,js,bootstrap,react,git,github,vscode,oracle"/>
 
 </div>
 
@@ -56,37 +56,18 @@
 
 | Project | Description |
 |---------|-------------|
-| 🏠 AI Home Construction Assistant | AI-powered house planning, estimation & material recommendation |
 | 🚌 VJ Bus Tracking System | Real-time bus tracking using Flask & Socket.IO |
-| 🎓 Student Stress Predictor | AI model to predict student stress levels |
-| 🎤 Speech-to-Text Converter | Python application for voice recognition |
-| 💰 Startup Investment Portal | DBMS project using Oracle SQL |
+| 🌾 Farm2Gov | Connecting farmers and government services through a digital platform |
+| ✈️ Trip Buddy | AI-powered personalized travel planning using RAG, LangGraph & Gemini |
+| 💻 OS Performance Analyzer | Interactive visualization and performance analysis of OS algorithms |
+| 🎯 Object Detection System | Real-time object detection using computer vision and deep learning |
+| 🪖 Helmet Hygiene System | Smart helmet hygiene monitoring system |
+
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vallurusrinivas1201&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=vallurusrinivas1201&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vallurusrinivas1201&layout=compact&theme=tokyonight"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=vallurusrinivas1201&theme=tokyonight&margin-w=15&margin-h=15"/>
-
-</div>
-
----
 
 <div align="center">
 
